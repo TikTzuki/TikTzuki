@@ -51,6 +51,10 @@
     "message": "Data modeling",
     "description": "The label for category 'Data modeling' in sidebar 'docSidebar'"
   },
+  "sidebar.docSidebar.category.production-patterns-data-architecture": {
+    "message": "Data architecture",
+    "description": "The label for category 'Data architecture' in sidebar 'docSidebar'"
+  },
   "sidebar.docSidebar.category.production-patterns-api-design": {
     "message": "Thiết kế API",
     "description": "The label for category 'API design' in sidebar 'docSidebar'"

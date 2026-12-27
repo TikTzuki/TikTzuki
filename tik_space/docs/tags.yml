@@ -37,6 +37,11 @@ storage:
   permalink: /storage
   description: Storage engines, indexes, query plans, replication and sharding.
 
+data-architecture:
+  label: Data architecture
+  permalink: /data-architecture
+  description: Analytical workloads, pipelines and data platforms beyond one application database.
+
 runtime:
   label: Backend runtime
   permalink: /runtime
