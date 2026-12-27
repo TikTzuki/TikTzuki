@@ -95,8 +95,8 @@ What has *not* changed, and will not: main memory around 100 ns, a datacenter ro
 - [Back-of-the-envelope estimation](back-of-the-envelope.md) — turning these into a capacity number.
 - [The network & latency](/docs/production-patterns/network-and-latency) — how latency composes
   across services, and why sequential dependencies add up faster than people expect.
-- [Connection pools & latency](/docs/production-patterns/connection-pools-and-latency) — where
-  the round-trip cost actually shows up in application code.
+- [Query round trips](/docs/production-patterns/query-round-trips) — where the round-trip cost
+  actually shows up in application code.
 
 ## Sources
 
