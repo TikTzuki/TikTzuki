@@ -55,6 +55,10 @@
     "message": "Data architecture",
     "description": "The label for category 'Data architecture' in sidebar 'docSidebar'"
   },
+  "sidebar.docSidebar.category.production-patterns-performance": {
+    "message": "Hiệu năng",
+    "description": "The label for category 'Performance' in sidebar 'docSidebar'"
+  },
   "sidebar.docSidebar.category.production-patterns-api-design": {
     "message": "Thiết kế API",
     "description": "The label for category 'API design' in sidebar 'docSidebar'"
