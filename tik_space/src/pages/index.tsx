@@ -44,7 +44,7 @@ export default function Home(): ReactNode {
         title={siteConfig.title}
         description={translate({
             id: 'home.meta.description',
-            message: 'Working notes on distributed backends: Kubernetes operations, WebSocket and MPC system design, elliptic-curve cryptography, libp2p networking and consensus protocols.',
+            message: 'Working notes on distributed backends: Kubernetes operations, WebSocket and MPC design, elliptic-curve cryptography, libp2p networking and consensus.',
         })}>
       <HomepageHeader />
       <main>

@@ -9,7 +9,7 @@
     "message": "Về tôi"
   },
   "home.meta.description": {
-    "message": "Ghi chép thực chiến về backend phân tán: vận hành Kubernetes, thiết kế hệ thống WebSocket và MPC, mật mã đường cong elliptic, mạng libp2p và các giao thức đồng thuận."
+    "message": "Ghi chép thực chiến về backend phân tán: vận hành Kubernetes, thiết kế WebSocket và MPC, mật mã đường cong elliptic, mạng libp2p và đồng thuận."
   },
   "home.areas.production.title": {
     "message": "Production patterns"
