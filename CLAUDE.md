@@ -23,7 +23,7 @@ quote job that used to commit to it every night was removed 2026-10-31).
   `../TAXONOMY.md`.
 - `tik_space/scripts/sync-knowledge.mjs` — copies in docs owned by sibling repos before every build
 - `tik_space/docs/tags.yml` — the controlled tag vocabulary; an undefined tag fails the build
-- `tik_space/sidebarItemsGenerator.ts` — regroups the flat 41-lesson category into its seven sets
+- `tik_space/sidebarItemsGenerator.ts` — regroups the flat production-patterns category into its sets (from knowledge-map.yaml)
 - `tik_space/redirects.json` — every URL the 2026 restructure moved
 - `tik_space/blog/` — Blog posts with `authors.yml`
 - `tik_space/src/components/` — React components (HomepageFeatures, PageTree, ui primitives)
@@ -39,9 +39,9 @@ This site publishes docs it does not own. Before each build, `tik_space/scripts/
 | files listed in `tiktuzki-gitops/knowledge-map.yaml`                                | routed under `/docs/operations/…` |
 | `senior-architect/plugins/production-patterns/skills/production-review/references/` | `/docs/production-patterns`       |
 
-The 41 lessons carry **no front matter of their own** — the sync injects title/tags/position
+The lessons carry **no front matter of their own** — the sync injects title/tags/position
 from `senior-architect/knowledge-map.yaml` into its copy. Never add front matter to the
-source files: `production-review/SKILL.md` links all 41 by relative path and the plugin
+source files: `production-review/SKILL.md` links every lesson by relative path and the plugin
 resolves them through `${CLAUDE_PLUGIN_ROOT}`.
 
 Both destination directories are **gitignored** and wiped on every build, so an edit made here is
